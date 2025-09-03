@@ -1,0 +1,2 @@
+infile=/global/homes/s/skachuck/202209_gia_paleo/data/ISMIPconf/ant_bedmachine_topg_8000m.flat0.2d.hdf5
+outfile=/global/homes/s/skachuck/202209_gia_paleo/data/ISMIPconf/ant_bedmachine_geometry_8000m.nc
